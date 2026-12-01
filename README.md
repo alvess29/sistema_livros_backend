@@ -109,3 +109,8 @@ A `capa` é opcional. Quando existe, é uma imagem JPEG em base64 no formato `da
 ## Repositório do front-end
 
 O front-end Angular que consome esta API fica em outro repositório: https://github.com/alvess29/sistema_livros_frontend.
+
+## Documentação
+
+- [Documentação do projeto (PDF)](docs/documentacao-projeto-biblioteca.pdf)
+- [Documentação do projeto (DOCX)](docs/documentacao-projeto-biblioteca.docx)
